@@ -1,0 +1,32 @@
+{
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "severity": 5,
+  "seed": 20261009,
+  "images": 4952,
+  "original_annotations": "data\\pascal\\VOCdevkit\\VOC2007\\Annotations",
+  "split_sha256": "46f3424f5769b4b9032673364380b6652346ab4d2fa66390cb75adf9d0f95afa",
+  "image_extension": ".png",
+  "format": "Lossless PNG; original resolution; original XML GT must be reused with file-path mapping",
+  "versions": {
+    "imagecorruptions": "1.1.2",
+    "numpy": "1.26.4",
+    "scikit-image": "0.25.2",
+    "Pillow": "12.3.0"
+  }
+}

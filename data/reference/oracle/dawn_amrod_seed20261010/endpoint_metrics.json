@@ -1,0 +1,32 @@
+{
+  "status": "second_oracle_seed_evaluated",
+  "seed": 20261010,
+  "endpoint_images": 67,
+  "metrics": {
+    "oracle": {
+      "AP50": 44.26476412953523,
+      "AP50_95": 26.707866896676926
+    },
+    "native": {
+      "AP50": 44.1570020330296,
+      "AP50_95": 25.897391576447497
+    },
+    "source": {
+      "AP50": 49.43014124184976,
+      "AP50_95": 30.57314109196076
+    }
+  },
+  "oracle_minus": {
+    "native": {
+      "AP50": 0.10776209650563118,
+      "AP50_95": 0.810475320229429
+    },
+    "source": {
+      "AP50": -5.1653771123145305,
+      "AP50_95": -3.8652741952838348
+    }
+  },
+  "oracle_candidate_updates": 0,
+  "oracle_candidate_skips": 6,
+  "oracle_candidate_update_fraction": 0.0
+}

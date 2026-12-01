@@ -1,0 +1,10 @@
+{
+  "final_datasets": [
+    "COCO-C",
+    "PASCAL-C",
+    "Clipart",
+    "ExDark",
+    "DAWN"
+  ],
+  "scope": "Five evaluated datasets"
+}

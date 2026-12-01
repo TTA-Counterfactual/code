@@ -1,0 +1,64 @@
+{
+  "status": "oracle_predictions_complete",
+  "protocol_sha256": "799d4b1b4a867a4e526fc4203d7c73d31ed0e409e2a6db213556b25e30f3609c",
+  "endpoint_predictions_sha256": "718a6bb4202a31d95dc36cc838cd0aef8325c31b8f0d4cea0db7fff1cf135fdd",
+  "decisions": [
+    {
+      "cursor": 15,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 37.899708279210024,
+      "skip_ap5095_pp": 38.37727071530104,
+      "repeat_ap5095_pp": 37.8970787259225,
+      "common_prestate_sha256": "2ebc8f61e6fdae9f85b7f9f872120ba2a5b097397d114a2c31acf7fcc5558d9e"
+    },
+    {
+      "cursor": 38,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 36.840154222574675,
+      "skip_ap5095_pp": 37.22701439945006,
+      "repeat_ap5095_pp": 36.8399218015205,
+      "common_prestate_sha256": "f0f9677e151f0e78c3e471400ee32578ff82515e6e0566e405e90f979c4ddbd1"
+    },
+    {
+      "cursor": 62,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 34.53748162675503,
+      "skip_ap5095_pp": 35.90207873763806,
+      "repeat_ap5095_pp": 34.53656005924895,
+      "common_prestate_sha256": "ccf6debec732140a82bac0fa29418bc04d22c1d16fce5b8a824674a878172f46"
+    },
+    {
+      "cursor": 93,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 33.61655466630341,
+      "skip_ap5095_pp": 34.68251376454787,
+      "repeat_ap5095_pp": 33.61652893098558,
+      "common_prestate_sha256": "efd2a8e669671e5998870c51340b8acfa83ed64e057204f222b80b9b10bbdb01"
+    },
+    {
+      "cursor": 116,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 33.35022978735515,
+      "skip_ap5095_pp": 33.85227949958367,
+      "repeat_ap5095_pp": 33.358095071035144,
+      "common_prestate_sha256": "f76fafc362c53e789c5885cc2be32c9af1477b07b5d94e2413c1ca075b0e8fa7"
+    },
+    {
+      "cursor": 139,
+      "action": "skip",
+      "reason": "no_positive_effect_after_numerical_control",
+      "update_ap5095_pp": 38.416279490097146,
+      "skip_ap5095_pp": 39.12549587037472,
+      "repeat_ap5095_pp": 38.41633213152533,
+      "common_prestate_sha256": "289fb6bdc9aaad88598fbc814ee1efc348671ce7d100c4c458e566fc42baef4a"
+    }
+  ],
+  "completed_steps": 155,
+  "endpoint_images": 67,
+  "process_start_cursor": 0
+}

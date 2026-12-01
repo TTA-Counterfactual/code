@@ -1,0 +1,13 @@
+method,comparison,confidence_threshold,events,annotations_across_event_probes,newly_missed,recovered,mean_event_flip_fraction
+amrod,update_vs_skip,0.3,147,46599,1096,1025,0.045515998197386165
+amrod,update_vs_skip,0.5,147,46599,1002,919,0.0412240606021588
+amrod,update_vs_skip,0.7,147,46599,904,807,0.03671752612717006
+amrod,repeat_vs_update,0.3,147,46599,2,4,0.0001287581278568204
+amrod,repeat_vs_update,0.5,147,46599,2,1,6.43790639284102e-05
+amrod,repeat_vs_update,0.7,147,46599,0,1,2.1459687976136735e-05
+stfar,update_vs_skip,0.3,150,47550,138,98,0.004963196635120904
+stfar,update_vs_skip,0.5,150,47550,121,111,0.004879074658254448
+stfar,update_vs_skip,0.7,150,47550,117,117,0.004921135646687677
+stfar,repeat_vs_update,0.3,150,47550,15,8,0.000483701366982122
+stfar,repeat_vs_update,0.5,150,47550,13,8,0.000441640378548894
+stfar,repeat_vs_update,0.7,150,47550,12,7,0.000399579390115666

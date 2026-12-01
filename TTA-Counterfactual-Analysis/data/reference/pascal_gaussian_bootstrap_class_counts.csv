@@ -1,0 +1,7 @@
+method,bootstrap_label,joint_label,events
+amrod,beneficial,beneficial,18
+amrod,harmful,harmful,21
+amrod,inconclusive,inconclusive,104
+stfar,beneficial,beneficial,6
+stfar,harmful,harmful,10
+stfar,inconclusive,inconclusive,134

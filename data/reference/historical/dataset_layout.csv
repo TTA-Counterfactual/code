@@ -1,0 +1,6 @@
+dataset,shift,images,classes,normal_conditions,native_metric,probe,stream_unique,source
+COCO-C,Synthetic corruptions,5000,80,45,COCO AP50 / AP50:95,500,4500,COCO val2017;15 corruptions x S1/S3/S5
+PASCAL-C,Synthetic corruptions,4952,20,45,VOC2007 eleven-point AP50,500,4452,VOC2007 test;15 corruptions x S1/S3/S5
+Clipart,Artistic depiction,500,20,1,VOC2007 eleven-point AP50,100,400,Clipart1k official test
+ExDark,Real low light,2563,12,1,COCO AP on annotated mapped categories,512,2051,Official test split;7117 boxes
+DAWN,Real adverse weather,1027,7,4,COCO AP on annotated mapped categories,64,259,"Release3;7846 boxes;CF Sand323 image records,314 distinct decoded pixel hashes"

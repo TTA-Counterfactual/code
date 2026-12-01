@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript using the entry in README.md."
+title: "When Test-Time Updates Help or Hurt Object Detection: An Empirical Counterfactual Analysis"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Shiyu
+  - family-names: Kang
+    given-names: Dae-Ki
