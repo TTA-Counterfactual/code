@@ -1,4 +1,0 @@
-dataset,method,seed,images,mAP50_VOC2007,gain_percentage_points,inference_seconds,endpoint
-Clipart1k,Source Only,20261009,500,0.2935844957828522,0.0,20.973454000000515,Official Clipart test split; VOC2007 AP50; no adaptation
-Clipart1k,STFAR final student,20261009,500,0.44778576493263245,15.420126914978027,22.12321479999999,Post-adaptation epoch10 fixed unaugmented test; VOC2007 AP50; no further updates
-Clipart1k,STFAR final teacher,20261009,500,0.45981234312057495,16.622784733772278,20.98318289999999,Post-adaptation epoch10 fixed unaugmented test; VOC2007 AP50; no further updates

@@ -1,3 +1,0 @@
-label,tp,fp,tn,fn,excluded,precision,recall,specificity,f1,balanced_accuracy,beneficial_reject,odds_ratio
-bootstrap_label,8,5,3,2,132,0.6153846153846154,0.8,0.375,0.6956521739130435,0.5875,0.4,2.4
-joint_label,8,5,3,2,132,0.6153846153846154,0.8,0.375,0.6956521739130435,0.5875,0.4,2.4

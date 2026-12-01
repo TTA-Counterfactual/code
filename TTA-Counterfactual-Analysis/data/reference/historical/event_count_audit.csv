@@ -1,8 +1,0 @@
-method,robust_sign,events
-amrod,beneficial,505
-amrod,harmful,497
-amrod,uncertain,21
-amrod,,27
-stfar,beneficial,471
-stfar,harmful,448
-stfar,uncertain,131

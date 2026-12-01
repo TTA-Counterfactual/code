@@ -1,9 +1,0 @@
-{
-  "status": "oracle_secondary_ap_verified",
-  "role": "Oracle",
-  "seed": 20261009,
-  "endpoint_images": 67,
-  "ap50_pp": 46.306286683439744,
-  "ap5095_pp": 27.882257397170022,
-  "predictions_sha256": "a16f456759b67d1cbf5ed769909ccff8df08f0a2276832dc719ebb7cb0db7be5"
-}
