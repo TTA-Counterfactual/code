@@ -8,6 +8,10 @@ The event scores preserve Update minus Skip AP, the RepeatUpdate discrepancy, an
 
 The AMROD Monitor diagnostic treats Allow as a prediction of beneficial immediate utility, and Reject as a prediction of non-beneficial utility. The defined-sign comparison uses 2,003 of 2,100 AMROD candidates in the expanded cohort. In the historical cohort, the five corresponding classification metrics are still calculated on historical flows only. The native monitoring objective and the probe-based diagnostic target have different definitions. Object matching and missed-detection analyses use the archived thresholds and annotation-coverage rules.
 
+## Revised manuscript output mapping
+
+The CPU entry point generates all nine figure PDFs and the numerical sources for the five main tables and nine appendix tables. See the [paper output index](../README.md#paper-outputs) for exact filenames. The current Tables 4 and 5 use all six seeds; legacy historical three-seed CSVs remain available separately. The CPU build uses the archived numerical evidence for analyses that require unavailable native prediction or checkpoint artifacts.
+
 ## Native replay and restart
 
 - Identical source inputs, saved RNG and model state, and matched augmentation packets are checked at the declared restore points. A shared-prefix STFAR DAWN Sand diagnostic observed later state and prediction differences after cross-process restart despite a checked restore point. A dual-process GPU test measured 1.6455× total throughput over serial and failed strict state, RNG and prediction equivalence. A serial repeat showed some differences as well. Formal runs used one native process at a time.

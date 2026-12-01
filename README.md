@@ -48,20 +48,34 @@ The two matrix commands above are dry runs. Exact native reproduction retains th
 
 ## Paper outputs
 
-| Paper output | Generator or reference input |
+The numbering below follows the revised manuscript. Run `python scripts/reproduce_results.py --output outputs/paper` to generate the files listed below. Paths are relative to `outputs/paper/` unless otherwise stated.
+
+| Paper output | Generated file or reference input |
 | --- | --- |
-| Figure 1, single-seed endpoints | `scripts/plot_endpoint_ap50.py` |
-| Figures 2–3, six-seed event status and per-stream utility | `scripts/plot_revision_core_figures.py` and `scripts/summarize_s1_streams.py` |
-| Figure 4, DAWN sensitivity | `scripts/plot_dawn_sensitivity.py` and `scripts/summarize_dawn_sensitivity.py` |
-| Figures 5–6, missed detections and AMROD Monitor | `scripts/plot_revision_core_figures.py` and `scripts/analyze_historical_events.py` |
-| Figure A1, Oracle decision probes | `scripts/plot_oracle_decision_probe.py` |
-| Figure A2, paired Bootstrap adjudication | `scripts/plot_revision_core_figures.py` and `scripts/summarize_probe_bootstrap_conditions.py` |
-| Figure A3, replay trajectories | `scripts/plot_revision_core_figures.py` and `scripts/audit_h1_horizons.py` |
-| Table 1 and original Table 2 | `data/reference/historical/dataset_layout.csv` and `data/reference/endpoints/native_performance_full_precision.csv` |
-| Tables 3–4, historical event and Monitor counts | `scripts/reproduce_results.py` |
-| Three-seed endpoints and paired stream tests | `scripts/plan_s2_representative.py`, `scripts/reproduce_results.py` and `scripts/summarize_s1_streams.py` |
-| Utility thresholds, target-level summaries and Monitor diagnostics | `scripts/analyze_historical_events.py` and `scripts/render_*_table.py` |
-| Supplemental Bootstrap, larger-probe, replay and Oracle tables | `scripts/reproduce_results.py`, `scripts/summarize_probe_bootstrap_conditions.py`, `scripts/audit_h1_horizons.py` and the Oracle summaries in `data/reference/oracle/` |
+| Figure 1 — Single-seed endpoint AP50 changes | `figures/final_ap50_paired.pdf` |
+| Figure 2 — Six-seed event outcomes | `figures/event_outcomes_six_seeds.pdf` |
+| Figure 3 — Per-stream immediate utility | `figures/stream_utility_six_seeds.pdf` |
+| Figure 4 — DAWN Sand probe sensitivity | `figures/dawn_probe_sensitivity.pdf` |
+| Figure 5 — Joint bootstrap and repeatability classification | `figures/bootstrap_joint_outcomes.pdf` |
+| Figure 6 — Utility and missed objects | `figures/utility_vs_missed_six_seeds.pdf` |
+| Figure 7 — AMROD monitor diagnostics | `figures/amrod_monitor_six_seeds.pdf` |
+| Figure 8 — Representative replay trajectories | `figures/representative_replay_trajectories.pdf` |
+| Figure A1 — Oracle decision probes | `figures/oracle_decision_probe.pdf` |
+| Table 1 — Dataset and probe partitions | `tables/table1_dataset_layout.csv`; repository input `configs/partitions.json` |
+| Table 2 — Single-seed endpoint results | `tables/table2_single_seed_endpoints.csv` |
+| Table 3 — Three-seed endpoint stability | `tables/s2_representative_endpoint_summary.csv`, `tables/s2_representative_rows.tex` |
+| Table 4 — Six-seed Update–Skip outcomes | `tables/table4_six_seed_event_counts.csv` |
+| Table 5 — Six-seed AMROD monitor decisions | `tables/table5_six_seed_monitor_counts.csv` |
+| Tables A1–A2 — Six-seed stream inference and Holm-adjusted tests | `tables/s1_incremental_stream_summary.csv`, `tables/s1_paired_native_utility_contrasts.csv`, `tables/s1_holm_family.csv` |
+| Table A3 — Historical paired-image bootstrap | `tables/probe_bootstrap_support_by_condition.csv`, `tables/probe_bootstrap_support.tex` |
+| Table A4 — Historical utility–miss associations | `historical/utility_relationships_by_condition.csv`, `tables/utility_misses_relationships.tex` |
+| Table A5 — Historical utility magnitude thresholds | `historical/utility_thresholds.csv`, `tables/utility_threshold_counts.tex` |
+| Table A6 — Historical monitor diagnostics | `historical/monitor_diagnostics.csv`, `tables/monitor_condition_diagnostics.tex` |
+| Table A7 — DAWN larger-probe check | `tables/dawn_probe_size_sensitivity.csv`, `tables/dawn_larger_probe_rows.tex` |
+| Table A8 — Archived and replay utility | `tables/anchor_comparison.csv`, `tables/h1_replay_rows.tex` |
+| Table A9 — Oracle endpoint comparisons | `tables/oracle_endpoint_table.csv`, `tables/oracle_two_seed_summary.json` |
+
+The legacy outputs `tables/table3_original_event_counts.csv` and `tables/table4_original_monitor_counts.csv` retain the historical three-seed results for comparison; their filenames do not refer to the revised manuscript's table numbers. The generated LaTeX fragments are intermediate table rows or tables; manuscript-specific formatting and revision markup may differ from the final manuscript.
 
 The aggregate Table 2 and Oracle endpoint receipts are inputs to the CPU build. Native recomputation requires the external assets listed in the run guide.
 

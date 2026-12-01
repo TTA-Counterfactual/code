@@ -102,9 +102,9 @@ def bootstrap_tables(output, events):
         shutil.copyfile(DATA/name, output/name)
 
 
-def historical_paper_tables(original, output):
+def event_and_monitor_tables(events, output, event_filename, monitor_filename):
     utility_rows, monitor_rows = [], []
-    for (condition, method), group in original.groupby(['condition', 'method']):
+    for (condition, method), group in events.groupby(['condition', 'method']):
         signs = group.robust_sign
         stream_means = group.loc[group.valid].groupby('flow').U_AP95_pp.mean()
         utility_rows.append(dict(condition=condition, method=method, defined=int(group.valid.sum()),
@@ -119,8 +119,8 @@ def historical_paper_tables(original, output):
                                      harmful_allowed=int((harmful & allow).sum()),
                                      harmful_rejected=int((harmful & reject).sum()),
                                      uncertain=int(signs.eq('uncertain').sum())))
-    streams.save_csv(output/'table3_original_event_counts.csv', utility_rows)
-    streams.save_csv(output/'table4_original_monitor_counts.csv', monitor_rows)
+    streams.save_csv(output/event_filename, utility_rows)
+    streams.save_csv(output/monitor_filename, monitor_rows)
 
 
 def native_pilot_tables(output):
@@ -151,7 +151,7 @@ def native_pilot_tables(output):
     streams.save_csv(output/'oracle_endpoint_table.csv', rows)
 
 
-def supplemental_tables(original, out):
+def supplemental_tables(original, events, out):
     for name, source in (
         ('table1_dataset_layout.csv', DATA/'historical/dataset_layout.csv'),
         ('appendix_historical_seed_tests.csv', DATA/'historical/archived_condition_seed_statistics.csv'),
@@ -160,7 +160,12 @@ def supplemental_tables(original, out):
         ('oracle_two_seed_summary.json', DATA/'oracle/dawn_amrod_seed20261010/two_seed_summary.json'),
     ):
         shutil.copyfile(source, out/name)
-    historical_paper_tables(original, out)
+    # Retain legacy filenames for the historical three-seed diagnostics.
+    event_and_monitor_tables(original, out, 'table3_original_event_counts.csv',
+                             'table4_original_monitor_counts.csv')
+    # Current revised manuscript: Tables 4 and 5 use all six seeds.
+    event_and_monitor_tables(events, out, 'table4_six_seed_event_counts.csv',
+                             'table5_six_seed_monitor_counts.csv')
     native_pilot_tables(out)
     anchor_rows = audit_h1_horizons.csv.DictReader((out/'anchor_comparison.csv').read_text(encoding='utf-8').splitlines())
     anchors = list(anchor_rows)
@@ -209,7 +214,7 @@ def main():
     stream_tables(events,tables)
     endpoint_tables(tables)
     bootstrap_tables(tables,original)
-    supplemental_tables(original,tables)
+    supplemental_tables(original,events,tables)
     historical.analyze(original, figures.read(DATA/'historical/archived_stream_statistics.csv'), diagnostics)
     for name, renderer, source in (
         ('utility_threshold_counts.tex', lambda records: render_utility_threshold_table.render(render_utility_threshold_table.totals(records)), 'utility_thresholds.csv'),
