@@ -89,12 +89,20 @@ The aggregate Table 2 and Oracle endpoint receipts are inputs to the CPU build. 
 
 ## Third-party code and citation
 
-STFAR and AMROD are obtained separately from their authors. For project provenance, third-party licenses, and dataset terms, see [third-party notices](THIRD_PARTY_NOTICES.md). A license for the study-authored material is pending author approval.
+STFAR and AMROD are obtained separately from their authors. For project provenance, third-party licenses, and dataset terms, see third-party notices.
 
 ```bibtex
-@unpublished{wang_kang_tta_counterfactual,
+@article{wang_kang_tta_counterfactual,
   author = {Wang, Shiyu and Kang, Dae-Ki},
   title = {When Test-Time Updates Help or Hurt Object Detection: An Empirical Counterfactual Analysis},
-  note = {Unpublished manuscript}
+  journal = {Applied Sciences},
+  year = {2026},
+  note = {Accepted for publication}
 }
 ```
+
+## License
+
+Unless otherwise stated, the original study-authored code and materials in this repository are released under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Third-party code, datasets, pretrained models, and other external materials remain subject to their respective licenses and terms.
